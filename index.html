@@ -2,308 +2,923 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>TELUGU AURA OFFICIAL</title>
 
-<title>MONEY ON TOP | Official</title>
-<meta name="description" content="MONEY ON TOP Official Telegram Community">
-
-<!-- Meta Pixel Code -->
+<!-- META PIXEL : PAGEVIEW ONLY -->
 <script>
 !function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f.fbq=n,n.push=n,n.loaded=!0,n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+{
+if(f.fbq)return;
+
+n=f.fbq=function(){
+n.callMethod ?
+n.callMethod.apply(n,arguments) :
+n.queue.push(arguments)
+};
+
+if(!f._fbq)f._fbq=n;
+
+n.push=n;
+n.loaded=!0;
+n.version='2.0';
+n.queue=[];
+
+t=b.createElement(e);
+t.async=!0;
+t.src=v;
+
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s);
+
+}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 
-fbq('init', '1948468616508887');
-fbq('track', 'PageView');
+fbq('init','1734610900989359');
+fbq('track','PageView');
 </script>
 
 <noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1948468616508887&ev=PageView&noscript=1"/>
+<img
+height="1"
+width="1"
+style="display:none"
+src="https://www.facebook.com/tr?id=1734610900989359&ev=PageView&noscript=1"
+/>
 </noscript>
-<!-- End Meta Pixel Code -->
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
 
-body {
-    min-height: 100vh;
-    background: #030407;
-    color: #fff;
-    font-family: Arial, sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-    overflow-x: hidden;
-    position: relative;
+html,
+body{
+width:100%;
+min-height:100%;
 }
 
-body::before {
-    content: "";
-    position: fixed;
-    width: 350px;
-    height: 350px;
-    background: #006bff;
-    filter: blur(150px);
-    opacity: .18;
-    top: 10%;
-    left: 50%;
-    transform: translateX(-50%);
-    pointer-events: none;
+body{
+
+font-family:
+Georgia,
+"Times New Roman",
+serif;
+
+background:
+radial-gradient(
+circle at 50% 40%,
+rgba(120,15,0,.38),
+transparent 45%
+),
+#120000;
+
+color:#ff9b7d;
+
+overflow-x:hidden;
+
 }
 
-.container {
-    width: 100%;
-    max-width: 420px;
-    position: relative;
-    z-index: 1;
-    text-align: center;
-    padding: 30px 23px;
-    border-radius: 25px;
-    background: linear-gradient(145deg,#10141d,#07090e);
-    border: 1px solid rgba(0,140,255,.35);
-    box-shadow: 0 0 45px rgba(0,100,255,.12),
-                0 25px 70px rgba(0,0,0,.8);
+/* BACKGROUND */
+
+body:before{
+
+content:"";
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+background:
+radial-gradient(
+circle at center,
+transparent 35%,
+rgba(0,0,0,.65)
+);
+
 }
 
-.logo-box {
-    width: 190px;
-    height: 190px;
-    margin: 0 auto 22px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+/* PAGE */
+
+.page{
+
+min-height:100vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+padding:25px 15px;
+
 }
 
-.logo-box img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    filter: drop-shadow(0 0 15px rgba(0,115,255,.25));
+/* CARD */
+
+.card{
+
+width:100%;
+
+max-width:700px;
+
+padding:58px 52px 42px;
+
+border-radius:42px;
+
+background:
+linear-gradient(
+180deg,
+rgba(38,0,0,.94),
+rgba(12,0,0,.98)
+);
+
+border:1px solid rgba(185,35,18,.75);
+
+box-shadow:
+
+0 0 25px rgba(130,20,0,.28),
+
+0 0 70px rgba(80,0,0,.35),
+
+inset 0 0 45px rgba(100,0,0,.18);
+
 }
 
-.status {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 9px 17px;
-    border: 1px solid #16477d;
-    background: rgba(0,100,255,.08);
-    border-radius: 30px;
-    color: #70baff;
-    font-size: 10px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 22px;
+/* OFFICIAL */
+
+.official{
+
+width:82%;
+
+height:62px;
+
+margin:0 auto 48px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:15px;
+
+border-radius:50px;
+
+border:1px solid rgba(190,35,20,.75);
+
+background:
+rgba(80,0,0,.28);
+
+color:#ffad95;
+
+font-size:21px;
+
+letter-spacing:6px;
+
+white-space:nowrap;
+
 }
 
-.dot {
-    width: 7px;
-    height: 7px;
-    background: #20d9ff;
-    border-radius: 50%;
-    box-shadow: 0 0 10px #20d9ff;
+.official-icon{
+
+font-size:16px;
+
 }
 
-h1 {
-    font-size: 34px;
-    font-weight: 900;
-    letter-spacing: 1.5px;
-    margin-bottom: 13px;
-    text-shadow: 0 0 20px rgba(0,120,255,.25);
+/* TITLE */
+
+.title{
+
+text-align:center;
+
+font-size:58px;
+
+font-weight:900;
+
+letter-spacing:1px;
+
+line-height:1.1;
+
+color:#ff613d;
+
+text-shadow:
+0 3px 12px rgba(0,0,0,.9);
+
 }
 
-h1 span {
-    color: #168bff;
+/* LINE */
+
+.line{
+
+width:210px;
+
+height:3px;
+
+margin:22px auto 55px;
+
+background:
+linear-gradient(
+90deg,
+transparent,
+#ff512c,
+#ff7048,
+#ff512c,
+transparent
+);
+
+box-shadow:
+0 0 12px rgba(255,70,35,.45);
+
 }
 
-.subtitle {
-    font-size: 13px;
-    color: #a5afc0;
-    line-height: 1.8;
-    margin-bottom: 25px;
+/* STATS */
+
+.stats{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+margin-bottom:52px;
+
 }
 
-.divider {
-    height: 1px;
-    width: 75%;
-    margin: 0 auto 23px;
-    background: linear-gradient(90deg,transparent,#167dff,transparent);
+.stat{
+
+text-align:center;
+
+position:relative;
+
 }
 
-.features {
-    display: flex;
-    gap: 9px;
-    margin-bottom: 25px;
+.stat:not(:last-child):after{
+
+content:"";
+
+position:absolute;
+
+right:0;
+
+top:3px;
+
+height:65px;
+
+width:1px;
+
+background:
+linear-gradient(
+180deg,
+transparent,
+#8a2114,
+transparent
+);
+
 }
 
-.feature {
-    flex: 1;
-    padding: 15px 4px;
-    border-radius: 12px;
-    background: #0d1522;
-    border: 1px solid #1c2c43;
+.number{
+
+display:block;
+
+font-size:43px;
+
+font-weight:900;
+
+color:#ff6846;
+
+line-height:1;
+
+margin-bottom:9px;
+
 }
 
-.feature strong {
-    display: block;
-    color: #fff;
-    font-size: 11px;
-    margin-bottom: 6px;
+.label{
+
+font-size:15px;
+
+letter-spacing:3px;
+
+color:#ff9b80;
+
+white-space:nowrap;
+
 }
 
-.feature small {
-    font-size: 9px;
-    color: #7f9bbd;
-    letter-spacing: .5px;
+/* TELEGRAM BUTTON */
+
+.join{
+
+width:100%;
+
+height:105px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:20px;
+
+border-radius:60px;
+
+text-decoration:none;
+
+background:
+
+linear-gradient(
+135deg,
+#ff7045 0%,
+#ff5527 45%,
+#ff4218 100%
+);
+
+color:#170000;
+
+font-family:
+Arial,
+Helvetica,
+sans-serif;
+
+font-size:27px;
+
+font-weight:800;
+
+letter-spacing:.3px;
+
+box-shadow:
+
+0 10px 30px rgba(255,70,25,.22),
+
+inset 0 1px 0 rgba(255,255,255,.20);
+
+transition:
+transform .18s ease,
+box-shadow .18s ease;
+
+margin-bottom:48px;
+
 }
 
-.join-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    width: 100%;
-    padding: 18px;
-    background: linear-gradient(100deg,#0875ed,#00a8ff);
-    color: #fff;
-    text-decoration: none;
-    border-radius: 12px;
-    font-size: 15px;
-    font-weight: 900;
-    letter-spacing: 1px;
-    box-shadow: 0 5px 25px rgba(0,120,255,.3);
-    transition: .3s;
+.join:hover{
+
+transform:translateY(-2px);
+
+box-shadow:
+
+0 14px 38px rgba(255,70,25,.34),
+
+inset 0 1px 0 rgba(255,255,255,.20);
+
 }
 
-.join-btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 30px rgba(0,140,255,.45);
+.join:active{
+
+transform:scale(.97);
+
 }
 
-.join-btn:active {
-    transform: scale(.98);
+.telegram{
+
+font-size:35px;
+
+transform:rotate(-18deg);
+
 }
 
-.telegram-icon {
-    width: 21px;
-    height: 21px;
-    fill: white;
+/* MEMBERS */
+
+.members{
+
+text-align:center;
+
+margin-bottom:45px;
+
 }
 
-.note {
-    font-size: 10px;
-    color: #718096;
-    line-height: 1.7;
-    margin-top: 20px;
+.members-title{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:12px;
+
+font-size:20px;
+
+letter-spacing:4px;
+
+color:#ff9d82;
+
+margin-bottom:13px;
+
+white-space:nowrap;
+
 }
 
-.footer {
-    margin-top: 22px;
-    padding-top: 17px;
-    border-top: 1px solid #202a39;
-    color: #63748a;
-    font-size: 10px;
-    letter-spacing: 1.5px;
+.diamond{
+
+font-size:13px;
+
+color:#ff9d82;
+
 }
 
-@media(max-width:380px) {
-    .container {
-        padding: 25px 17px;
-    }
+.count{
 
-    .logo-box {
-        width: 165px;
-        height: 165px;
-    }
+font-family:
+Arial,
+Helvetica,
+sans-serif;
 
-    h1 {
-        font-size: 29px;
-    }
+font-size:65px;
+
+font-weight:900;
+
+color:#ff603c;
+
+line-height:1;
+
+white-space:nowrap;
+
 }
+
+.count small{
+
+font-size:29px;
+
+}
+
+/* BOTTOM */
+
+.bottom{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:24px;
+
+font-size:17px;
+
+color:#ff987b;
+
+letter-spacing:1px;
+
+margin-bottom:37px;
+
+white-space:nowrap;
+
+}
+
+.bottom-item{
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+}
+
+/* FOOTER */
+
+.footer{
+
+text-align:center;
+
+font-family:Arial,sans-serif;
+
+font-size:13px;
+
+letter-spacing:1px;
+
+color:#7e392b;
+
+white-space:nowrap;
+
+}
+
+.footer strong{
+
+color:#bd654f;
+
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+body{
+
+overflow:hidden;
+
+}
+
+.page{
+
+height:100dvh;
+
+min-height:100dvh;
+
+padding:12px;
+
+align-items:center;
+
+}
+
+.card{
+
+width:76vw;
+
+padding:34px 18px 27px;
+
+border-radius:34px;
+
+}
+
+/* OFFICIAL */
+
+.official{
+
+width:94%;
+
+height:48px;
+
+margin-bottom:35px;
+
+font-size:12px;
+
+letter-spacing:2.5px;
+
+gap:7px;
+
+}
+
+/* TITLE */
+
+.title{
+
+font-size:22px;
+
+letter-spacing:0;
+
+line-height:1.25;
+
+}
+
+.line{
+
+width:140px;
+
+height:3px;
+
+margin:16px auto 35px;
+
+}
+
+/* STATS */
+
+.stats{
+
+margin-bottom:36px;
+
+}
+
+.number{
+
+font-size:26px;
+
+margin-bottom:7px;
+
+}
+
+.label{
+
+font-size:8px;
+
+letter-spacing:1.5px;
+
+}
+
+.stat:not(:last-child):after{
+
+height:45px;
+
+}
+
+/* BUTTON */
+
+.join{
+
+height:72px;
+
+border-radius:50px;
+
+font-size:17px;
+
+gap:11px;
+
+margin-bottom:35px;
+
+}
+
+.telegram{
+
+font-size:26px;
+
+}
+
+/* MEMBERS */
+
+.members{
+
+margin-bottom:32px;
+
+}
+
+.members-title{
+
+font-size:12px;
+
+letter-spacing:2px;
+
+gap:7px;
+
+margin-bottom:10px;
+
+}
+
+.count{
+
+font-size:48px;
+
+}
+
+.count small{
+
+font-size:21px;
+
+}
+
+/* BOTTOM */
+
+.bottom{
+
+font-size:8.5px;
+
+gap:9px;
+
+margin-bottom:26px;
+
+}
+
+.bottom-item{
+
+gap:4px;
+
+}
+
+/* FOOTER */
+
+.footer{
+
+font-size:7px;
+
+}
+
+}
+
+/* SMALL PHONES */
+
+@media(max-width:370px){
+
+.card{
+
+width:78vw;
+
+padding-top:28px;
+
+padding-bottom:23px;
+
+}
+
+.official{
+
+height:44px;
+
+margin-bottom:28px;
+
+font-size:11px;
+
+}
+
+.title{
+
+font-size:19px;
+
+}
+
+.line{
+
+margin-bottom:29px;
+
+}
+
+.stats{
+
+margin-bottom:30px;
+
+}
+
+.number{
+
+font-size:23px;
+
+}
+
+.label{
+
+font-size:7px;
+
+}
+
+.join{
+
+height:64px;
+
+font-size:15px;
+
+margin-bottom:29px;
+
+}
+
+.members{
+
+margin-bottom:27px;
+
+}
+
+.members-title{
+
+font-size:10px;
+
+}
+
+.count{
+
+font-size:43px;
+
+}
+
+.bottom{
+
+font-size:7.5px;
+
+margin-bottom:22px;
+
+}
+
+.footer{
+
+font-size:6.5px;
+
+}
+
+}
+
 </style>
+
 </head>
 
 <body>
 
-<div class="container">
+<div class="page">
 
-    <!-- LOGO -->
-    <div class="logo-box">
-        <img src="file_000000006c6482088a7494477c66b4da.png"
-             alt="Money On Top Logo">
-    </div>
+<div class="card">
 
-    <!-- STATUS -->
-    <div class="status">
-        <span class="dot"></span>
-        OFFICIAL TELEGRAM COMMUNITY
-    </div>
+<!-- OFFICIAL CHANNEL -->
 
-    <!-- CHANNEL NAME -->
-    <h1>MONEY <span>ON TOP</span></h1>
+<div class="official">
 
-    <p class="subtitle">
-        Welcome to MONEY ON TOP.
-        Join our official Telegram community
-        and stay connected with our latest updates.
-    </p>
+<span class="official-icon">◉</span>
 
-    <div class="divider"></div>
+<span>OFFICIAL CHANNEL</span>
 
-    <!-- FEATURES -->
-    <div class="features">
+</div>
 
-        <div class="feature">
-            <strong>OFFICIAL</strong>
-            <small>COMMUNITY</small>
-        </div>
+<!-- TITLE -->
 
-        <div class="feature">
-            <strong>UPDATES</strong>
-            <small>TELEGRAM</small>
-        </div>
+<div class="title">
+𓆩𝐓𝐄𝐋𝐔𝐆𝐔〆𝐀𝐔𝐑𝐀 ᴼᶠᶠᴵᶜᴵᴬᴸ 𓆪
+</div>
 
-        <div class="feature">
-            <strong>CONNECT</strong>
-            <small>JOIN US</small>
-        </div>
+<div class="line"></div>
 
-    </div>
+<!-- STATS -->
 
-    <!-- TELEGRAM BUTTON -->
-    <a class="join-btn"
-       href="https://t.me/+yRYoQVF3ZMg4ZWI1
-       target="_blank"
-       rel="noopener noreferrer">
+<div class="stats">
 
-        <svg class="telegram-icon"
-             viewBox="0 0 24 24">
-            <path d="M22 2L2 10.5l7.2 2.4L12 21l4-5.2L22 2zM9.2 12.2l8.4-5.5-6.2 7.2-.5 3.5-1.7-5.2z"/>
-        </svg>
+<div class="stat">
 
-        JOIN TELEGRAM →
+<span class="number">98%</span>
 
-    </a>
+<span class="label">ACCURACY</span>
 
-    <p class="note">
-        Please make informed decisions.
-        No earnings or outcomes are guaranteed.
-    </p>
+</div>
 
-    <div class="footer">
-        © 2026 MONEY ON TOP
-    </div>
+<div class="stat">
+
+<span class="number">24/7</span>
+
+<span class="label">SUPPORT</span>
+
+</div>
+
+<div class="stat">
+
+<span class="number">100%</span>
+
+<span class="label">FREE</span>
+
+</div>
+
+</div>
+
+<!-- TELEGRAM -->
+
+<a
+href="https://t.me/+yRYoQVF3ZMg4ZWI1"
+target="_blank"
+rel="noopener noreferrer"
+class="join"
+>
+
+<span class="telegram">➤</span>
+
+<span>JOIN ON TELEGRAM</span>
+
+</a>
+
+<!-- MEMBERS -->
+
+<div class="members">
+
+<div class="members-title">
+
+<span class="diamond">◆</span>
+
+<span>ACTIVE MEMBERS</span>
+
+</div>
+
+<div class="count">
+1.1<small>K+</small>
+</div>
+
+</div>
+
+<!-- BOTTOM -->
+
+<div class="bottom">
+
+<div class="bottom-item">
+
+<span class="diamond">◆</span>
+
+<span>100% Free</span>
+
+</div>
+
+<div class="bottom-item">
+
+<span class="diamond">◆</span>
+
+<span>New Content Daily</span>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<div class="footer">
+
+TELUGU AURA •
+<strong>PREMIUM COMMUNITY</strong>
+
+</div>
+
+</div>
 
 </div>
 
